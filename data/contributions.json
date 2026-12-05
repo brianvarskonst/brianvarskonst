@@ -3,7 +3,7 @@
   "username": "brianvarskonst",
   "range": {
     "start": "2025-11-30",
-    "end": "2026-12-04"
+    "end": "2026-12-05"
   },
   "source": "https://github.com/users/brianvarskonst/contributions",
   "days": [
@@ -1849,11 +1849,16 @@
     },
     {
       "date": "2026-12-03",
-      "count": 247,
+      "count": 246,
       "level": 3
     },
     {
       "date": "2026-12-04",
+      "count": 11,
+      "level": 1
+    },
+    {
+      "date": "2026-12-05",
       "count": 0,
       "level": 0
     }
