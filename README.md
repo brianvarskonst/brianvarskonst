@@ -20,9 +20,9 @@ I work at the intersection of architecture, delivery, DevOps and engineering lea
 </picture>
 
 <!-- contribution-summary:start -->
-**10,321 contributions** · **206 active days**<br />
-Visible calendar: 2025-12-28 — 2026-12-28.<br />
-Peak: 2026-12-23 · 581 contributions.
+**10,736 contributions** · **207 active days**<br />
+Visible calendar: 2025-12-28 — 2026-12-29.<br />
+Peak: 2026-12-23 · 580 contributions.
 <!-- contribution-summary:end -->
 
 <sub>A view of my [GitHub contribution activity](https://github.com/brianvarskonst?tab=overview). Each tile is one day; building height reflects activity.</sub>
