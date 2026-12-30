@@ -21,7 +21,7 @@ I work at the intersection of architecture, delivery, DevOps and engineering lea
 
 <!-- contribution-summary:start -->
 **10,736 contributions** · **207 active days**<br />
-Visible calendar: 2025-12-28 — 2026-12-29.<br />
+Visible calendar: 2025-12-28 — 2026-12-30.<br />
 Peak: 2026-12-23 · 580 contributions.
 <!-- contribution-summary:end -->
 
